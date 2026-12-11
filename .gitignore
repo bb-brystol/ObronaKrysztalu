@@ -35,3 +35,4 @@ crashlytics-build.properties
 Thumbs.db
 /[Aa]ssets/_Recovery/
 /[Aa]ssets/_Recovery.meta
+/Docs/*.pdf
