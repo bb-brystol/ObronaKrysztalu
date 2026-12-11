@@ -155,16 +155,6 @@ Poziom 4 jest najtrudniejszy. Bot gra prosto i przegrał z ostatnim bossem. Po t
 
 Zrzuty ekranu są w folderze Docs/Screenshots.
 
-## Skrypty z kursu
-
-| Skrypt | Użycie w grze |
-|---|---|
-| RotateMarker | Obraca i kołysze kryształ. Pola w Inspectorze. |
-| MoveToPoint | Zebrany kryształ ze złoża leci do Wielkiego Kryształu. |
-| LifecycleProbe | Wypisuje Awake, OnEnable, Start i OnDisable. Liczy kroki FixedUpdate. |
-| Enemy | Ruch wroga w FixedUpdate przez Rigidbody.MovePosition. |
-| Game | Restart przez SceneManager.LoadScene. |
-
 ## Znane problemy i ograniczenia
 
 1. UI jest zrobione w OnGUI. Kurs używa Canvas i TextMeshPro.
