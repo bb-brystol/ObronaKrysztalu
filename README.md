@@ -2,6 +2,10 @@
 
 Gra 3D typu tower defense. Obcy lecą po ścieżce do kryształu. Gracz stawia wieże i broni kryształu przez 20 fal na 4 poziomach.
 
+## Autor
+
+Bartłomiej Bryś, nr albumu 163013
+
 ## Dane projektu
 
 | Pole | Wartość |
